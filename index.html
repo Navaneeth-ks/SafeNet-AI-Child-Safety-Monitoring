@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeNet - AI-powered IoT child safety monitoring system project portfolio.">
+    <title>SafeNet | Intelligent Child Safety</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#" class="logo"><span>●</span> SafeNet</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#technology">Technology</a>
+        <a href="#architecture">Architecture</a>
+    </nav>
+    <a href="#demo" class="nav-button">Explore Demo ↗</a>
+</header>
+
+<main>
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> IoT + AI SAFETY TECHNOLOGY</div>
+        <h1>Smarter Monitoring.<br><span>Safer Tomorrow.</span></h1>
+        <p>
+            SafeNet is an intelligent child safety monitoring prototype
+            combining IoT sensors, real-time communication and extensible
+            AI integration to identify potential safety events.
+        </p>
+        <div class="hero-actions">
+            <a href="#overview" class="primary-btn">Explore Project ↗</a>
+            <a href="#architecture" class="secondary-btn">View Architecture</a>
+        </div>
+        <div class="hero-stats">
+            <div><strong>IoT</strong><small>Hardware integration</small></div>
+            <div><strong>Live</strong><small>Data communication</small></div>
+            <div><strong>AI-ready</strong><small>Extensible design</small></div>
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="orb"></div>
+        <div class="monitor-card">
+            <div class="monitor-top">
+                <span>SAFETY MONITOR</span>
+                <span class="online"><i></i> DEMO</span>
+            </div>
+            <div class="radar">
+                <div class="radar-ring ring-one"></div>
+                <div class="radar-ring ring-two"></div>
+                <div class="radar-ring ring-three"></div>
+                <div class="radar-center">⌖</div>
+                <span class="radar-dot"></span>
+            </div>
+            <div class="monitor-bottom">
+                <div><small>DEVICE</small><strong>ESP32 NODE</strong></div>
+                <div><small>MONITORING</small><strong>SIMULATED</strong></div>
+            </div>
+            <div class="status-line"><span></span> Portfolio demonstration interface</div>
+        </div>
+    </div>
+</section>
+
+<section class="section overview" id="overview">
+    <div class="section-label">01 / THE PROJECT</div>
+    <h2>Safety monitoring,<br><span>reimagined through technology.</span></h2>
+    <div class="overview-grid">
+        <div>
+            <h3>The Problem</h3>
+            <p>
+                Traditional monitoring approaches may not identify unusual
+                physical activity or potential safety incidents quickly enough.
+                Caregivers need timely information about events that may require
+                attention.
+            </p>
+        </div>
+        <div>
+            <h3>Our Approach</h3>
+            <p>
+                SafeNet explores an IoT-based monitoring architecture using
+                an ESP32, mmWave radar sensor inputs, backend APIs and
+                WebSocket communication to deliver real-time event updates.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="features">
+    <div class="section-label">02 / CAPABILITIES</div>
+    <h2>Built around <span>real-time safety.</span></h2>
+    <div class="feature-grid">
+        <article class="feature-card">
+            <div class="feature-icon">⌁</div>
+            <h3>Sensor Monitoring</h3>
+            <p>ESP32-based hardware architecture for collecting environmental and movement-related sensor inputs.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">↯</div>
+            <h3>Real-Time Updates</h3>
+            <p>WebSocket communication for transmitting monitoring events between the backend and connected clients.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">⌖</div>
+            <h3>Safety Events</h3>
+            <p>Event handling architecture for potential falls, inactivity and restricted-zone alerts.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">✳</div>
+            <h3>AI/ML Extension</h3>
+            <p>Designed to support future machine-learning models for activity recognition and event classification.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">⌘</div>
+            <h3>Backend APIs</h3>
+            <p>Node.js and Express-based REST API structure for telemetry and safety alert management.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">◉</div>
+            <h3>Location Data</h3>
+            <p>Architecture can be extended to process location information from supported positioning hardware.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section technology" id="technology">
+    <div class="section-label">03 / TECH STACK</div>
+    <h2>Technology powering <span>SafeNet.</span></h2>
+    <div class="tech-list">
+        <span>ESP32</span>
+        <span>Node.js</span>
+        <span>Express.js</span>
+        <span>JavaScript</span>
+        <span>WebSockets</span>
+        <span>Python</span>
+        <span>IoT Sensors</span>
+        <span>AI / ML Integration</span>
+        <span>REST APIs</span>
+    </div>
+</section>
+
+<section class="section" id="architecture">
+    <div class="section-label">04 / SYSTEM ARCHITECTURE</div>
+    <h2>From sensor input <span>to safety alert.</span></h2>
+    <div class="architecture">
+        <div class="arch-box">
+            <span>01</span><strong>Sensor Layer</strong>
+            <small>ESP32 + mmWave radar</small>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">
+            <span>02</span><strong>Backend Layer</strong>
+            <small>Node.js + Express APIs</small>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">
+            <span>03</span><strong>Processing</strong>
+            <small>Event rules + AI extension</small>
+        </div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">
+            <span>04</span><strong>Dashboard</strong>
+            <small>Live updates + alerts</small>
+        </div>
+    </div>
+</section>
+
+<section class="section demo-section" id="demo">
+    <div class="section-label">05 / INTERACTIVE PREVIEW</div>
+    <h2>Explore the <span>safety interface.</span></h2>
+    <p class="demo-note">This is a simulated portfolio demonstration. It does not connect to a physical ESP32 or receive live sensor data.</p>
+
+    <div class="dashboard">
+        <div class="dashboard-header">
+            <div><span class="live-dot"></span> SAFENET MONITOR</div>
+            <span>SIMULATION MODE</span>
+        </div>
+        <div class="dashboard-grid">
+            <div class="metric">
+                <small>DEVICE</small>
+                <strong>ESP32 NODE</strong>
+                <span>Demo device</span>
+            </div>
+            <div class="metric">
+                <small>ACTIVITY</small>
+                <strong id="activityValue">Normal</strong>
+                <span>Simulated status</span>
+            </div>
+            <div class="metric">
+                <small>ZONE</small>
+                <strong id="zoneValue">Safe</strong>
+                <span>Simulated zone</span>
+            </div>
+        </div>
+        <div class="alert-panel">
+            <div>
+                <strong>Safety event simulator</strong>
+                <p id="alertMessage">No simulated events yet.</p>
+            </div>
+            <div class="demo-buttons">
+                <button onclick="simulateEvent('normal')">Normal</button>
+                <button onclick="simulateEvent('inactivity')">Inactivity</button>
+                <button onclick="simulateEvent('fall')">Fall event</button>
+                <button onclick="simulateEvent('zone')">Zone entry</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section contribution">
+    <div class="section-label">06 / DEVELOPMENT</div>
+    <h2>Engineering a <span>safer system.</span></h2>
+    <div class="contribution-box">
+        <h3>Project Contributions</h3>
+        <ul>
+            <li>Developed the prototype architecture for an IoT-based safety monitoring system.</li>
+            <li>Integrated an ESP32-oriented hardware and sensor data workflow.</li>
+            <li>Designed backend REST API and WebSocket communication components.</li>
+            <li>Structured safety-event handling for monitoring and alert workflows.</li>
+            <li>Explored future AI/ML and positioning integration possibilities.</li>
+        </ul>
+        <p class="disclaimer">
+            Development status: Prototype. Physical sensor integration, trained
+            AI models and real positioning must be implemented and validated
+            before these capabilities can be considered operational.
+        </p>
+    </div>
+</section>
+
+<section class="closing">
+    <div class="section-label">THE FUTURE OF SAFETY</div>
+    <h2>Technology with a<br><span>purpose that matters.</span></h2>
+    <p>SafeNet — Exploring intelligent, connected safety monitoring.</p>
+    <a href="#overview" class="primary-btn">Back to Project ↑</a>
+</section>
+</main>
+
+<footer>
+    <a href="#" class="logo"><span>●</span> SafeNet</a>
+    <p>IoT + AI Child Safety Monitoring Prototype</p>
+    <span>© 2026 SafeNet Project</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
